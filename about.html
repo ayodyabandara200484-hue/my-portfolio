@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bloom - About Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        body {
+            background: linear-gradient(to bottom, #fff9fb, #ffeef4);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+        }
+
+        .about-hero {
+            height: 55vh;
+            min-height: 480px;
+            background: linear-gradient(rgba(255,77,109,0.4), rgba(255,77,109,0.5)), 
+                        url('https://images.unsplash.com/photo-1490750967868-88aa4486c946') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            margin-bottom: 80px;
+        }
+        .about-hero h1 {
+            font-size: 3.8rem;
+            text-shadow: 0 4px 15px rgba(0,0,0,0.4);
+        }
+
+        .section {
+            padding: 100px 5%;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .section-title {
+            font-size: 2.9rem;
+            color: #ff4d6d;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .story-content {
+            max-width: 850px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.18rem;
+            line-height: 1.85;
+            color: #444;
+        }
+
+        .promise {
+            background: white;
+            padding: 70px 60px;
+            border-radius: 28px;
+            box-shadow: 0 15px 45px rgba(255, 77, 109, 0.1);
+            margin: 80px auto;
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <h1 class="logo">Fresh<span>Bloom</span></h1>
+    
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <div class="icons">
+        <i class="ri-heart-line"></i>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="ri-shopping-cart-line"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <span id="userStatus" style="cursor: pointer; font-weight: 500; color: #ff4d6d;"></span>
+    </div>
+</header>
+
+<!-- About Hero -->
+<section class="about-hero">
+    <div>
+        <h1>Our Story</h1>
+        <p style="font-size: 1.4rem; margin-top: 15px;">Bringing beauty and joy through flowers since day one</p>
+    </div>
+</section>
+
+<!-- Our Story -->
+<section class="section">
+    <h2 class="section-title">About Fresh Bloom</h2>
+    <div class="story-content">
+        <p>Fresh Bloom is a passionate flower shop based in Colombo, dedicated to spreading happiness through beautiful, fresh flowers.</p>
+        <p>We believe that flowers have the power to express emotions when words fall short. Every bouquet is carefully handcrafted with love, using only the freshest flowers sourced daily from trusted local growers.</p>
+        <p>From birthdays and anniversaries to special surprises and moments of comfort — we deliver not just flowers, but memories and smiles.</p>
+    </div>
+</section>
+
+<!-- Our Promise -->
+<section class="section">
+    <div class="promise">
+        <h2 class="section-title" style="margin-bottom: 50px;">Our Promise to You</h2>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 50px; text-align: center;">
+            <div>
+                <i class="ri-flower-line" style="font-size: 3.8rem; color: #ff4d6d;"></i>
+                <h3 style="margin: 20px 0 12px;">Daily Freshness</h3>
+                <p>Flowers are selected and arranged fresh every single morning</p>
+            </div>
+            <div>
+                <i class="ri-truck-line" style="font-size: 3.8rem; color: #ff4d6d;"></i>
+                <h3 style="margin: 20px 0 12px;">Same-Day Delivery</h3>
+                <p>Reliable and fast delivery throughout Colombo and suburbs</p>
+            </div>
+            <div>
+                <i class="ri-heart-3-line" style="font-size: 3.8rem; color: #ff4d6d;"></i>
+                <h3 style="margin: 20px 0 12px;">Handcrafted with Love</h3>
+                <p>Every arrangement is made with care and attention to detail</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WhatsApp Widget -->
+<div class="whatsapp-widget" style="position: fixed; bottom: 30px; right: 30px; z-index: 1000; display: flex; flex-direction: column; gap: 12px;">
+    <a href="https://wa.me/94777838810?text=Hi%20Githmi!%20I%20would%20like%20to%20know%20more%20about%20Fresh%20Bloom%20🌸" 
+       target="_blank" style="width:68px; height:68px; background:#25D366; color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:34px; box-shadow:0 10px 30px rgba(37,211,102,0.45);">
+        🌸
+    </a>
+    <a href="https://wa.me/94726890522?text=Hi%20Ayodya!%20I%20would%20like%20to%20know%20more%20about%20Fresh%20Bloom%20🌸" 
+       target="_blank" style="width:68px; height:68px; background:#25D366; color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:34px; box-shadow:0 10px 30px rgba(37,211,102,0.45);">
+        🌷
+    </a>
+</div>
+
+<!-- Shopping Cart Sidebar -->
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+<div class="side-cart" id="sideCart">
+    <div class="cart-header">
+        <h2>Your Cart 🌸</h2>
+        <span onclick="toggleCart()" style="font-size:28px; cursor:pointer;">&times;</span>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total: Rs. <span id="cartTotal">0</span></div>
+    <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <h3>Fresh Bloom</h3>
+        <p>Email: freshbloom@email.com</p>
+        <p>Address: No 07, King Street, Colombo 07</p>
+        <p>Contact: Githmi - +94 77 783 8810 | Ayodya - +94 72 689 0522</p>
+        <p>THANK YOU FOR HAVING US !!</p>
+    </div>
+    <div class="social-icons">
+        <i class="ri-facebook-fill"></i>
+        <i class="ri-instagram-line"></i>
+        <i class="ri-whatsapp-line"></i>
+    </div>
+</footer>
+
+<script>
+// ================== SHOPPING CART FUNCTIONALITY ==================
+let cart = JSON.parse(localStorage.getItem('freshBloomCart')) || [];
+
+function saveCart() {
+    localStorage.setItem('freshBloomCart', JSON.stringify(cart));
+    updateCartCount();
+}
+
+function updateCartCount() {
+    const countEl = document.getElementById('cartCount');
+    if (countEl) {
+        const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+        countEl.textContent = totalItems;
+    }
+}
+
+function addToCart(name, price, image) {
+    const existing = cart.find(item => item.name === name);
+    if (existing) {
+        existing.quantity += 1;
+    } else {
+        cart.push({ name, price: parseFloat(price), image, quantity: 1 });
+    }
+    saveCart();
+    alert(name + " added to cart successfully! 🌸");
+}
+
+function changeQuantity(index, change) {
+    cart[index].quantity += change;
+    if (cart[index].quantity < 1) cart[index].quantity = 1;
+    saveCart();
+    renderCart();
+}
+
+function removeFromCart(index) {
+    if (confirm("Remove this item from cart?")) {
+        cart.splice(index, 1);
+        saveCart();
+        renderCart();
+    }
+}
+
+function renderCart() {
+    const container = document.getElementById('cartItems');
+    if (!container) return;
+    container.innerHTML = '';
+    if (cart.length === 0) {
+        container.innerHTML = '<p style="text-align:center; padding:40px; color:#666;">Your cart is empty 🌼</p>';
+        document.getElementById('cartTotal').textContent = '0';
+        return;
+    }
+    let total = 0;
+    cart.forEach((item, index) => {
+        const itemTotal = item.price * item.quantity;
+        total += itemTotal;
+        const div = document.createElement('div');
+        div.className = 'cart-item';
+        div.innerHTML = `
+            <img src="${item.image}" alt="${item.name}">
+            <div style="flex:1;">
+                <h4>${item.name}</h4>
+                <p>Rs. ${item.price} × ${item.quantity}</p>
+                <div class="quantity-controls">
+                    <button onclick="changeQuantity(${index}, -1)">−</button>
+                    <span style="min-width:20px; text-align:center;">${item.quantity}</span>
+                    <button onclick="changeQuantity(${index}, 1)">+</button>
+                    <button onclick="removeFromCart(${index})" style="margin-left:15px; color:red; border:none; background:none;">Remove</button>
+                </div>
+            </div>
+            <div style="text-align:right; font-weight:bold;">Rs. ${itemTotal}</div>
+        `;
+        container.appendChild(div);
+    });
+    document.getElementById('cartTotal').textContent = total.toFixed(0);
+}
+
+function toggleCart() {
+    const cartEl = document.getElementById('sideCart');
+    const overlay = document.getElementById('overlay');
+    cartEl.classList.toggle('open');
+    overlay.classList.toggle('show');
+    if (cartEl.classList.contains('open')) renderCart();
+}
+
+function checkout() {
+    if (cart.length === 0) {
+        alert("Your cart is empty!");
+        return;
+    }
+    alert("Thank you for shopping at Fresh Bloom! 🌸\n\nYour total is Rs. " + document.getElementById('cartTotal').textContent);
+}
+
+function updateUserStatus() {
+    const isLoggedIn = localStorage.getItem('isLoggedIn');
+    const username = localStorage.getItem('username');
+    const userStatus = document.getElementById('userStatus');
+    if (isLoggedIn === 'true' && username) {
+        userStatus.innerHTML = `👤 ${username} | <a href="#" onclick="logout()" style="color:#ff4d6d; text-decoration:none; margin-left:10px;">Logout</a>`;
+    } else {
+        userStatus.innerHTML = `<a href="login.html" style="color:#ff4d6d; text-decoration:none;">Login / Register</a>`;
+    }
+}
+
+function logout() {
+    if (confirm("Are you sure you want to logout?")) {
+        localStorage.removeItem('isLoggedIn');
+        localStorage.removeItem('username');
+        alert('Logged out successfully');
+        window.location.href = 'index.html';
+    }
+}
+
+// Initialize
+document.addEventListener('DOMContentLoaded', () => {
+    updateCartCount();
+    updateUserStatus();
+});
+
+window.addToCart = addToCart;
+window.changeQuantity = changeQuantity;
+window.removeFromCart = removeFromCart;
+window.toggleCart = toggleCart;
+window.checkout = checkout;
+window.logout = logout;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fresh Bloom - Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <style>
+        /* Previous styles remain the same + WhatsApp widget styles */
+        body {
+            background: linear-gradient(to bottom, #fff9fb, #ffeef4);
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        .contact-section {
+            padding: 130px 5% 110px;
+            max-width: 1280px;
+            margin: 0 auto;
+        }
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 90px;
+            align-items: flex-start;
+            justify-content: center;
+        }
+        .left-side {
+            flex: 1;
+            min-width: 320px;
+        }
+        .form-card {
+            flex: 1;
+            min-width: 340px;
+            background: white;
+            padding: 55px 50px;
+            border-radius: 28px;
+            box-shadow: 0 20px 50px rgba(255, 77, 109, 0.1);
+            border: 1px solid #ffe0eb;
+        }
+        h2 {
+            font-size: 3.4rem;
+            color: #ff4d6d;
+            line-height: 1.15;
+            margin-bottom: 18px;
+        }
+        .left-side p {
+            font-size: 1.18rem;
+            color: #555;
+            line-height: 1.75;
+        }
+        .input-group {
+            margin-bottom: 26px;
+        }
+        label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: 600;
+            color: #ff4d6d;
+            font-size: 1.02rem;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 17px 22px;
+            border: 2px solid #ffe5eb;
+            border-radius: 18px;
+            font-size: 1.02rem;
+            transition: all 0.3s ease;
+        }
+        input:focus, textarea:focus {
+            border-color: #ff4d6d;
+            box-shadow: 0 0 0 4px rgba(255, 77, 109, 0.12);
+            outline: none;
+        }
+        textarea {
+            min-height: 170px;
+            resize: vertical;
+        }
+        .error {
+            color: #ff4d6d;
+            font-size: 14px;
+            margin-top: 6px;
+            display: none;
+        }
+        .success-message {
+            background: #e8f5e8;
+            color: #1e6b2e;
+            padding: 18px;
+            border-radius: 18px;
+            margin: 25px 0;
+            display: none;
+            text-align: center;
+            font-weight: 500;
+        }
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #ff4d6d, #ff7a95);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.15rem;
+            font-weight: 600;
+            cursor: pointer;
+            margin-top: 15px;
+            box-shadow: 0 10px 25px rgba(255, 77, 109, 0.25);
+            transition: all 0.3s ease;
+        }
+        .submit-btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 15px 30px rgba(255, 77, 109, 0.35);
+        }
+
+        /* ====================== WHATSAPP FLOATING WIDGET ====================== */
+        .whatsapp-widget {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            z-index: 1000;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 12px;
+        }
+        .whatsapp-btn {
+            width: 65px;
+            height: 65px;
+            background: #25D366;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+            transition: all 0.3s ease;
+            text-decoration: none;
+        }
+        .whatsapp-btn:hover {
+            transform: scale(1.12);
+            box-shadow: 0 12px 30px rgba(37, 211, 102, 0.5);
+        }
+        .whatsapp-label {
+            background: white;
+            color: #ff4d6d;
+            padding: 8px 16px;
+            border-radius: 30px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            white-space: nowrap;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            pointer-events: none;
+        }
+        .whatsapp-btn:hover + .whatsapp-label {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+<!-- Your existing header remains unchanged -->
+<header class="header">
+    <h1 class="logo">Fresh<span>Bloom</span></h1>
+    
+    <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="hamburger">☰</label>
+
+    <div class="mobile-menu">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="shop.html">Shop</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="contact.html" class="active">Contact</a>
+    </div>
+
+    <div class="icons">
+        <i class="ri-heart-line"></i>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="ri-shopping-cart-line"></i>
+            <span class="cart-count" id="cartCount">0</span>
+        </div>
+        <span id="userStatus" style="cursor: pointer; font-weight: 500; color: #ff4d6d;"></span>
+    </div>
+</header>
+
+<!-- Contact Section (same beautiful light design) -->
+<section class="contact-section">
+    <div class="contact-row">
+        <div class="left-side">
+            <h2>Let's Get In Touch 🌸</h2>
+            <p>We'd love to hear from you! Whether you have questions about our flowers, want to place a special order, need delivery details, or just want to say hello — feel free to reach out.</p>
+            
+            <div style="margin-top: 50px;">
+                <h3 style="color: #ff4d6d; margin-bottom: 15px;">Contact Information</h3>
+                <p><strong>📍 Address:</strong> No 07, King Street, Colombo 07</p>
+                <p><strong>📧 Email:</strong> ayodyabandara09@gmail.com</p>
+                <p><strong>📞 Githmi:</strong> +94 77 783 8810</p>
+                <p><strong>📞 Ayodya:</strong> +94 72 689 0522</p>
+            </div>
+        </div>
+
+        <form id="contactForm" action="https://formsubmit.co/your-email@gmail.com" method="POST">
+    
+    <!-- Your existing fields stay the same -->
+    <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" name="name" id="name" placeholder="Enter your full name" required>
+        <div id="nameError" class="error">Name must be at least 3 characters long.</div>
+    </div>
+
+    <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" name="email" id="email" placeholder="ayodyabandara02@icloud.com" required>
+        <div id="emailError" class="error">Please enter a valid email address.</div>
+    </div>
+
+    <div class="input-group">
+        <label>Phone Number (Optional)</label>
+        <input type="tel" name="phone" id="phone" placeholder="+94 71 190 2022">
+    </div>
+
+    <div class="input-group">
+        <label>Your Message</label>
+        <textarea name="message" id="message" placeholder="Tell us about your special flower request..." required></textarea>
+        <div id="messageError" class="error">Message must be at least 10 characters long.</div>
+    </div>
+
+    <!-- Hidden fields for better email -->
+    <input type="hidden" name="_subject" value="🌸 New Customer Message from Fresh Bloom Website!">
+    <input type="hidden" name="_next" value="https://yourwebsite.com/contact.html"> <!-- Or a thank you page -->
+    <input type="hidden" name="_captcha" value="false">
+    <input type="hidden" name="_autoresponse" value="Thank you for contacting Fresh Bloom! We received your message and will reply soon. 🌷">
+
+    <button type="submit" class="submit-btn">
+        Send Message 🌷
+    </button>
+</form>
+            
+
+            <div id="successMessage" class="success-message">
+                🌸 Thank you! Your message has been sent successfully.<br>We'll get back to you very soon!
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- WhatsApp Floating Chat Widget -->
+<div class="whatsapp-widget">
+    <!-- Githmi -->
+    <a href="https://wa.me/94777838810?text=Hi%20Fresh%20Bloom!%20I'd%20like%20to%20know%20more%20about%20your%20flowers%20%F0%9F%8C%B8" 
+       target="_blank" class="whatsapp-btn" title="Chat with Githmi">
+        🌸
+    </a>
+    <div class="whatsapp-label">Chat with Githmi on WhatsApp</div>
+
+    <!-- Ayodya -->
+    <a href="https://wa.me/94726890522?text=Hi%20Fresh%20Bloom!%20I'd%20like%20to%20know%20more%20about%20your%20flowers%20%F0%9F%8C%B8" 
+       target="_blank" class="whatsapp-btn" title="Chat with Ayodya" style="background: #25D366; margin-top: 8px;">
+        🌷
+    </a>
+    <div class="whatsapp-label">Chat with Ayodya on WhatsApp</div>
+</div>
+
+<!-- Shopping Cart Sidebar -->
+<div class="overlay" id="overlay" onclick="toggleCart()"></div>
+<div class="side-cart" id="sideCart">
+    <div class="cart-header">
+        <h2>Your Cart 🌸</h2>
+        <span onclick="toggleCart()" style="font-size:28px; cursor:pointer;">&times;</span>
+    </div>
+    <div id="cartItems"></div>
+    <div class="cart-total">Total: Rs. <span id="cartTotal">0</span></div>
+    <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <h3>Fresh Bloom</h3>
+        <p>Email: ayodyabandara09@gmail.com</p>
+        <p>Address: No 07, King Street, Colombo 07</p>
+        <p>Contact: Githmi - +94 77 783 8810 | Ayodya - +94 72 689 0522</p>
+        <p>THANK YOU FOR HAVING US !!</p>
+    </div>
+    <div class="social-icons">
+        <i class="ri-facebook-fill"></i>
+        <i class="ri-instagram-line"></i>
+        <i class="ri-whatsapp-line"></i>
+    </div>
+</footer>
+
+
+<script>
+// Remove EmailJS if you added it before
+
+const contactForm = document.getElementById('contactForm');
+const successMessage = document.getElementById('successMessage');
+
+contactForm.addEventListener('submit', function(e) {
+    // Validation stays the same
+    const name = document.getElementById('name').value.trim();
+    const email = document.getElementById('email').value.trim();
+    const message = document.getElementById('message').value.trim();
+
+    let isValid = true;
+
+    if (name.length < 3) {
+        document.getElementById('nameError').style.display = 'block';
+        isValid = false;
+    } else document.getElementById('nameError').style.display = 'none';
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!emailPattern.test(email)) {
+        document.getElementById('emailError').style.display = 'block';
+        isValid = false;
+    } else document.getElementById('emailError').style.display = 'none';
+
+    if (message.length < 10) {
+        document.getElementById('messageError').style.display = 'block';
+        isValid = false;
+    } else document.getElementById('messageError').style.display = 'none';
+
+    if (isValid) {
+        // Form will submit normally via FormSubmit
+        successMessage.style.display = 'block';
+        // No need to reset here — FormSubmit will handle redirect or you can keep reset
+    }
+});
+</script>
+// Keep all your cart, user status, and other scripts here...
+// (Paste the rest of your previous JavaScript code below)
+
+document.addEventListener('DOMContentLoaded', () => {
+    updateCartCount();
+    updateUserStatus();
+});
+
+window.addToCart = addToCart;
+window.changeQuantity = changeQuantity;
+window.removeFromCart = removeFromCart;
+window.toggleCart = toggleCart;
+window.checkout = checkout;
+window.logout = logout;
+</script>
+
+</body>
+</html>
